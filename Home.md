@@ -13,4 +13,4 @@ In RMextract we do not perform the full integral, but instead assume for the ion
 
 <img src="https://github.com/maaijke/RMextract/blob/master/doc/RM2.png" width="300px">
 
-with vTEC the vertical integrated total electron content and am the airmass correction factor.
+with _vTEC_ the vertical integrated total electron content and _am_ the geometrically airmass correction factor. In order to get the rotation measure, we need the total electron content and the Earth magnetic field at the piercepoit through the ionospheric screen.
